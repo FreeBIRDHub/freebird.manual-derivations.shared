@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/regcommunity/freebird.eil67.manual-derivations.shared",
+  "source_commit": "19ff47d24d70e685ed0c6d4e11f59e795f16f10b",
+  "source_tag": "v2.0.0",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.manual-derivations.shared",
+  "target_tag": "v2.0.0",
+  "content": "Registered artefacts, module identities, and module versions are unchanged.",
+  "changes": "Active repository locations and workspace commit lock updated for FreeBIRDHub.",
+  "scope": "The selected source release and its Git history; historical refs and releases remain upstream."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "v0.9.1",
+  "source_repository": "https://github.com/RBirdwatcher/freebird.eil67.manual-derivations.shared",
+  "source_branch": "feat/match_ecb_file_headers",
+  "source_commit": "3efb3fcc75553a9ed070a5834ac7530316ac58a2",
+  "source_content_version": "v9.7.0-ecb68.1",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.manual-derivations.shared",
+  "previous_target_commit": "ecf53dc1d5c62f88931cfe715a5fe81ef5e63b96",
+  "copied_on": "2026-11-18",
+  "content_policy": "CSV, code and fixture bytes retained; release metadata, dependency pins and report-package versions updated."
+}

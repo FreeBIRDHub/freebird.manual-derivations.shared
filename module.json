@@ -1,0 +1,128 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "row_selector": "the DER rule's cube link from INSTRMNT_RL to itself; added in v0.9.13 Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "cube_link",
+      "sha256": "0a575e3cd0363eb7a421143466298368d6a9f0c984180f446679083434f2cff6",
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "row_selector": "each INSTRMNT_RL field the derivation reads, to GRSS_CRRYNG_AMNT; added in v0.9.13 Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 12,
+      "rows_written": 12,
+      "semantic_type": "cube_structure_item_link",
+      "sha256": "ad2ae984d8e8f17f2d727833de41af7e6025a5570c6c1ce5bc0bd1552e322e7d",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "row_selector": "header only; shared logical rules removed; v0.9.13: the DER rule deriving INSTRMNT_RL in place Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "logical_transformation_rule",
+      "sha256": "f005fe362d3295089af4199d1041768008d75dd8dd6f6f096130ff02124bbe82",
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_link.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "member_link",
+      "sha256": "fcc8fe27ae4df9906ccce9a9c6a8f35263a7224331e1d7d57320f0e5fbf670cd",
+      "source_file": "artefacts/smcubes_artefacts/member_link.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "row_selector": "the DER routine of INSTRMNT_RL.GRSS_CRRYNG_AMNT; added in v0.9.13 Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 1,
+      "rows_written": 1,
+      "semantic_type": "routine",
+      "sha256": "803cf2a49f9cd6906ee323bea8347c5f32170d199aca20946d982ef8732ecae0",
+      "source_file": "artefacts/smcubes_artefacts/routine.csv"
+    },
+    {
+      "artefact_type": "generated_python",
+      "output_file": "resources/derivation_files/manually_generated/INSTRMNT_RL_GRSS_CRRYNG_AMNT_derived.py",
+      "row_selector": "authored field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "python_transformations",
+      "sha256": "b978070530269c2dfba0142c04527bd323b2400e00cd460baa4edb8af680c6cf",
+      "source_file": "resources/derivation_files/manually_generated/INSTRMNT_RL_GRSS_CRRYNG_AMNT_derived.py"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "e83f4a823208e3456d192f9cb2971f561f7537be",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.manual-derivations.shared"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "66a17ef2b552d4fbc25ff5782b2baeff02dec867",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.manual-derivations.shared"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-layer.eil"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-layer.eil": "v1.3.0"
+  },
+  "extracted_from": {
+    "artefact": "modules/freebird.eil67.generated-python.derivations/artefacts/derivation_files/manually_generated/INSTRMNT_RL_GRSS_CRRYNG_AMNT_derived.py",
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.generated-python.derivations",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.manual-derivations.shared",
+  "module_type": "advanced_processing",
+  "notes": [
+    "Shared authored derivations, reusable routines and implementation providers.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.manual-derivations.shared v0.9.8 (65eb427094a5), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: the active derivation INSTRMNT_RL.GRSS_CRRYNG_AMNT published as DER content in place on INSTRMNT_RL (routine R_DER_INSTRMNT_RL__GRSS_CRRYNG_AMNT, rule TR_INSTRMNT_RL__DER); dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: input layer cubes carry the ECB's _EIL suffix (4 files); dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "2c95abf5c8f62a240a2e858cdb17d93cd17d7ec8",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.manual-derivations.shared"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivations.shared"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

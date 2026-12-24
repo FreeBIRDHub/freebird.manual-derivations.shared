@@ -1,0 +1,65 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "dd00366282ad7386897a9bd11be31e234097167d",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "rows": 0,
+      "old_header": [
+        "LOGICAL_TRANSFORMATION_RULE_ID",
+        "SEMANTIC_TRANSFORMATION_RULE_ID",
+        "ALGORITHM",
+        "ADDITIONAL_FILTERS",
+        "SOURCE_LAYER",
+        "DESTINATION_LAYER",
+        "TRANSFORMATION_TYPE",
+        "VALID_FROM",
+        "VALID_TO",
+        "MAINTENANCE_AGENCY_ID",
+        "LOGICAL_TRANSFORMATION_RULE_TYPE",
+        "DESCRIPTION"
+      ],
+      "header": [
+        "LOGICAL_TRANSFORMATION_RULE_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "ALGORITHM",
+        "DESCRIPTION",
+        "DOCUMENT_URL",
+        "ANNEX",
+        "LOGICAL_TRANSFORMATION_RULE_TYPE",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "8a2ffe4afb80e12cab1ab93d5a4e5d6b9becb740756aeff785f3ce3570b48e35",
+      "sha256": "bc7bab8667ebf1bc14d3e89a0c3d48259d7d049de93d6c804ad5b9e51207f6e9"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/member_link.csv",
+      "rows": 0,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_STRUCTURE_ITEM_LINK_ID",
+        "SOURCE_MEMBER_ID",
+        "DESTINATION_MEMBER_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "CUBE_STRUCTURE_ITEM_LINK_ID",
+        "DESTINATION_MEMBER_ID",
+        "SOURCE_MEMBER_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "e1b7f6b9ae22fe0807dcc146af6ea4784c056838437bed735c5786b4fff42089",
+      "sha256": "fcc8fe27ae4df9906ccce9a9c6a8f35263a7224331e1d7d57320f0e5fbf670cd"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}
